@@ -45,3 +45,11 @@ python projectile_with_air_resistance.py
 ```
 
 Try changing `launch_speed`, `ball_radius` or `air_density` at the top of the file and see what happens.
+
+## Next steps
+
+- Add wind (headwind and tailwind) to see how it changes the best angle.
+- Compare different balls, such as a football and a table tennis ball.
+- Test the simulation against real throws measured with a tape measure.
+
+Made by Abdul Basit Aamir as part of my mechanical engineering project portfolio.
