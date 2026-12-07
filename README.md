@@ -53,3 +53,5 @@ Try changing `launch_speed`, `ball_radius` or `air_density` at the top of the fi
 - Test the simulation against real throws measured with a tape measure.
 
 Made by Abdul Basit Aamir as part of my mechanical engineering project portfolio.
+
+- Idea: model wind as an extra force pushing against the ball's horizontal motion.
